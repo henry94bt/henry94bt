@@ -1,0 +1,36 @@
+name: Gráfico de actividad
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # cada día de madrugada (hora canaria)
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/actividad.yml"
+      - "scripts/grafico_actividad.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dibujar el gráfico
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+        run: python scripts/grafico_actividad.py
+      - name: Guardar el gráfico
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add actividad.svg
+          if git commit -m "Actualizar gráfico de actividad"; then
+            git push
+          fi
