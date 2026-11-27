@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="./profile-3d-contrib/perfil-3d-atlantico.svg" alt="Mis contribuciones en GitHub en 3D" width="100%"/>
+<img src="./actividad.svg" alt="Mi actividad en GitHub durante el último año" width="100%"/>
 
 </div>
 
