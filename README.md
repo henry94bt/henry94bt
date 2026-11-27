@@ -12,6 +12,10 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/henry-data-analyst-)
 [![Instagram](https://img.shields.io/badge/@hbtdata-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/hbtdata)
 
+<br/><br/>
+
+<img src="./profile-3d-contrib/perfil-3d-atlantico.svg" alt="Mis contribuciones en GitHub en 3D" width="100%"/>
+
 </div>
 
 <br/>
