@@ -20,7 +20,7 @@
 
 Soy **Henry**, analista de datos y automatización en **Las Palmas de Gran Canaria**. Vengo de ADE y de un Máster en Big Data, y me gusta juntar las dos cosas: entender el negocio y construir la herramienta que lo resuelve.
 
-- 📍 Trabajo en una agencia de comunicación creativa en Gran Canaria: reporting de KPIs, automatización y licitaciones públicas.
+- 📍 Hasta enero de 2027, en una agencia de comunicación creativa en Gran Canaria: reporting de KPIs, automatización y licitaciones públicas. Ahora, proyectos de datos y [webs para negocios de Canarias](https://hbtdata.es/webs/).
 - 🗺️ Lo que más disfruto: coger un dato público en bruto y convertirlo en un mapa o un dashboard que cualquiera entiende desde el móvil.
 - 🤖 Últimamente: pipelines con GitHub Actions y flujos con la API de Claude.
 - 🏖️ Fuera de la pantalla: playa, montaña y la UD Las Palmas.
